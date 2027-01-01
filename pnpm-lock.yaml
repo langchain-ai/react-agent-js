@@ -54,8 +54,8 @@ importers:
         specifier: 10.15.0
         version: 10.15.0(jiti@2.7.0)
       globals:
-        specifier: ^17.14.0
-        version: 17.14.0
+        specifier: ^17.15.1
+        version: 17.15.1
       jiti:
         specifier: ^2.7.0
         version: 2.7.0
@@ -628,8 +628,8 @@ packages:
     resolution: {integrity: sha512-oahGvuMGQlPw/ivIYBjVSrWAfWLBeku5tpPE2fOPLi+WHffIWbuh2tCjhyQhTBPMf5E9jDEH4FOmTYgYwbKwtQ==}
     engines: {node: '>=18'}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.1:
+    resolution: {integrity: sha512-F38EYmQkyFjZRJYF47oJBW7OrGX7bwqDeMJVty5FjcsaP7yxt32w+cx+4unNrLBwfkGTiyDu1S+cHj+/ZL+7gQ==}
     engines: {node: '>=18'}
 
   hashery@1.5.1:
@@ -1472,7 +1472,7 @@ snapshots:
 
   globals@14.0.0: {}
 
-  globals@17.14.0: {}
+  globals@17.15.1: {}
 
   hashery@1.5.1:
     dependencies:
